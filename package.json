@@ -1,0 +1,13 @@
+{
+  "name": "vhod",
+  "private": true,
+  "type": "module",
+  "description": "Personal encrypted mini-archive with instant QR login from your phone",
+  "scripts": {
+    "build": "node scripts/copy-vendor.mjs"
+  },
+  "dependencies": {
+    "@netlify/blobs": "latest",
+    "jsqr": "1.4.0"
+  }
+}
